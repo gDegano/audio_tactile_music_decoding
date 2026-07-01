@@ -1,7 +1,6 @@
-# Donders_repo
+# AT_repo
 
-Code for the **AT-music** project (audio-tactile music perception), run on the
-Donders cluster. Two independent analysis arms, each documented in its own
+Code for the **AT-music** project (audio-tactile music perception). Two independent analysis arms, each documented in its own
 README:
 
 - **[EEG/](EEG/)** — mTRF decoding of the music envelope and beat from EEG.
