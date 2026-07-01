@@ -1,0 +1,18 @@
+# Exploratory / superseded analyses not part of the published pipeline
+EEG/_old/
+fMRI/mods/
+
+# Cluster job artifacts
+slurm-*.out
+*.out
+noteSlurm.txt
+
+# MATLAB artifacts
+*.asv
+*.m~
+slprj/
+
+# Large MATLAB data/results — never commit these, but keep small code assets
+*.mat
+!EEG/Preprocessing/labels.mat
+!EEG/Preprocessing/labelsORIG.mat
